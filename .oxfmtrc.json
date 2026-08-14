@@ -1,0 +1,35 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "tabWidth": 2,
+  "semi": true,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "sortTailwindcss": {
+    "stylesheet": "./src/global.css",
+    "functions": ["tv"]
+  },
+  "sortImports": {
+    "customGroups": [
+      {
+        "groupName": "app",
+        "elementNamePattern": ["@/**"]
+      }
+    ],
+    "groups": [["builtin", "external"], "app", ["parent", "sibling", "index", "style"], "unknown"]
+  },
+  "sortPackageJson": false,
+  "ignorePatterns": [
+    "node_modules/",
+    ".expo/",
+    "dist/",
+    "coverage/",
+    "ios/",
+    "android/",
+    "expo-env.d.ts",
+    "src/uniwind-types.d.ts",
+    "*.tsbuildinfo",
+    "package-lock.json",
+    "assets/"
+  ]
+}

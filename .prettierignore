@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+ios/
+android/
+expo-env.d.ts
+src/uniwind-types.d.ts
+*.tsbuildinfo
+package-lock.json
+assets/
+.claude/
