@@ -48,13 +48,10 @@ export default (): ExpoConfig => ({
       // Declares the app uses no non-exempt encryption, which otherwise blocks every
       // TestFlight/App Store submission behind a manual compliance question.
       ITSAppUsesNonExemptEncryption: false,
-      // Metro serves the JS bundle over HTTP. iOS ATS blocks that unless we opt in:
-      // NSAllowsLocalNetworking covers localhost + RFC1918 (10/8, 172.16–31, 192.168).
-      // NSAllowsArbitraryLoads is also required because this machine's advertised
-      // packager IP (e.g. 172.168.x.x) sits outside that private range.
+      // Allow HTTP connections to Metro. NSAllowsLocalNetworking would override
+      // NSAllowsArbitraryLoads on modern iOS versions.
       NSAppTransportSecurity: {
         NSAllowsArbitraryLoads: true,
-        NSAllowsLocalNetworking: true,
       },
     },
     // React Native reads and writes UserDefaults, which Apple requires you to declare.
