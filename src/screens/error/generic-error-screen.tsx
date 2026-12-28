@@ -1,5 +1,6 @@
 import { SymbolView } from "expo-symbols";
-import { Button, Card, useThemeColor } from "heroui-native";
+import { Card, useThemeColor } from "heroui-native";
+import { Button } from "@/components/ui/button";
 import { View } from "react-native";
 
 import { StandardView } from "@/components/ui/screen-containers/standard-view";

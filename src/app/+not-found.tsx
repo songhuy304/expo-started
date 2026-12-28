@@ -1,6 +1,6 @@
 import { useRouter } from "expo-router";
 
-import { GenericErrorScreen } from "@/screens/error/generic-error-screen";
+import { GenericErrorScreen } from "@/screens";
 
 export default function NotFoundScreen() {
   const router = useRouter();

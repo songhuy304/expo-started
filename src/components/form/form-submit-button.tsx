@@ -1,4 +1,4 @@
-import { Button } from "heroui-native";
+import { Button } from "@/components/ui/button";
 
 import { useFormContext } from "@/hooks/form/form-context";
 
@@ -16,10 +16,12 @@ export function FormSubmitButton({ label, loadingLabel = "Submitting..." }: Form
         <Button
           variant="primary"
           size="lg"
-          isDisabled={!canSubmit || isSubmitting}
+          isDisabled={!canSubmit}
+          isLoading={isSubmitting}
+          loadingText={loadingLabel}
           onPress={() => void form.handleSubmit()}
         >
-          {isSubmitting ? loadingLabel : label}
+          {label}
         </Button>
       )}
     </form.Subscribe>

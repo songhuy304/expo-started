@@ -1,7 +1,8 @@
-import { Button, Card, Separator } from "heroui-native";
+import { Card, Separator } from "heroui-native";
 import { View } from "react-native";
 
 import { ExternalLink } from "@/components/external-link";
+import { Button } from "@/components/ui/button";
 import { StandardScrollView } from "@/components/ui/screen-containers/standard-scroll-view";
 import { Typography } from "@/components/ui/typography";
 

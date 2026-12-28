@@ -1,4 +1,4 @@
-import { HomeScreen } from "@/screens/home-screen";
+import { HomeScreen } from "@/screens";
 
 export default function Index() {
   return <HomeScreen />;

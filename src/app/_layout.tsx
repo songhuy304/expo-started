@@ -4,7 +4,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 
 import { AppProviders } from "@/components/app-providers";
 import "@/global.css";
-import { GenericErrorScreen } from "@/screens/error/generic-error-screen";
+import { GenericErrorScreen } from "@/screens";
 export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>

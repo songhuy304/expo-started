@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@gorhom/bottom-sheet": "^5.2.14",
+    "@iconpik/react-native": "^0.1.7",
     "@tanstack/react-form": "^1.33.3",
     "@tanstack/react-query": "^5.101.4",
     "axios": "^1.19.0",
@@ -41,7 +42,9 @@
     "expo-system-ui": "~57.0.2",
     "expo-web-browser": "~57.0.2",
     "heroui-native": "^1.0.8",
+    "install": "^0.13.0",
     "moti": "^0.30.0",
+    "npm": "^12.2.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native": "0.86.2",

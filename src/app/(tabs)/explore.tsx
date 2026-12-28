@@ -1,4 +1,4 @@
-import { ExploreScreen } from "@/screens/explore-screen";
+import { ExploreScreen } from "@/screens";
 
 export default function Explore() {
   return <ExploreScreen />;
