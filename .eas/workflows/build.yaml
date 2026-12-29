@@ -1,4 +1,4 @@
-name: Build App
+name: Build Staging
 
 on:
   push:
@@ -6,16 +6,9 @@ on:
       - main
 
 jobs:
-  build_android:
-    name: Build Android
+  build_android_staging:
+    name: Build Android Staging
     type: build
     params:
       platform: android
-      profile: production
-
-  build_ios:
-    name: Build iOS
-    type: build
-    params:
-      platform: ios
-      profile: production
+      profile: staging
