@@ -1,7 +1,21 @@
 import { Button as HeroButton, Spinner, useThemeColor } from "heroui-native";
 import type { ComponentProps } from "react";
+import { type VariantProps, tv } from "tailwind-variants";
 
-export type ButtonProps = ComponentProps<typeof HeroButton> & {
+const buttonVariants = tv({
+  variants: {
+    shape: {
+      rounded: "rounded-2xl",
+      square: "rounded-none",
+      pill: "rounded-full",
+    },
+  },
+  defaultVariants: {
+    shape: "rounded",
+  },
+});
+
+export type ButtonProps = ComponentProps<typeof HeroButton> & VariantProps<typeof buttonVariants> & {
   isLoading?: boolean;
   loadingText?: string;
 };
@@ -11,6 +25,8 @@ function CustomButton({
   loadingText,
   isDisabled,
   children,
+  shape,
+  className,
   ...props
 }: ButtonProps) {
   const accentForeground = useThemeColor("accent-foreground");
@@ -18,6 +34,7 @@ function CustomButton({
   return (
     <HeroButton
       {...props}
+      className={buttonVariants({ shape, class: className })}
       isDisabled={isDisabled || isLoading}
     >
       {isLoading && !props.asChild ? (
