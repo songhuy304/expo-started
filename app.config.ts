@@ -9,10 +9,10 @@ import webBrowserPlugin from "expo-web-browser/plugin";
 import type { ExpoConfig } from "expo/config";
 
 // ── Project identity ─────────────────────────────────────────────────
-const APP_NAME = "my-app";
-const APP_SLUG = "my-app";
-const BUNDLE_ID = "com.myapp";
-const SCHEME = "myapp";
+const APP_NAME = "squikyyyy";
+const APP_SLUG = "squikyyyy";
+const BUNDLE_ID = "com.squikyyyy";
+const SCHEME = "squikyyyy";
 
 // ── Build variants ───────────────────────────────────────────────────
 // Each variant gets its own bundle identifier and scheme so a dev build, a preview
