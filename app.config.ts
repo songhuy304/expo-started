@@ -74,6 +74,11 @@ export default (): ExpoConfig => ({
     output: "single",
     favicon: "./assets/images/favicon.png",
   },
+  extra: {
+    eas: {
+      projectId: "c456df05-15b6-4cf2-8b84-ea967f205cb1",
+    },
+  },
   plugins: [
     routerPlugin(),
     splashScreenPlugin({
